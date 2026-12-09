@@ -52,6 +52,7 @@ $$
 These two matrices are more different, but still roughly similar with elements noticeably close.
 
 ![[1 points more.png]]
+
 ## Systems of Equation
 
 Without listing all the systems of equations, the LS eight point system was
